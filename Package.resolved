@@ -1,0 +1,15 @@
+{
+  "originHash" : "845d3b39b9e1e3e180c2b3fcdc6924acdb04177c629d2098b3328d1834b969ed",
+  "pins" : [
+    {
+      "identity" : "swiftanvil-anvil-bench",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-bench.git",
+      "state" : {
+        "revision" : "fb7d48a24fd63a21fbb16b87ab1212d081640f64",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
