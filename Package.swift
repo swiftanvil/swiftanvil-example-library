@@ -21,20 +21,13 @@ let package = Package(
     targets: [
         .target(
             name: "CounterKit",
-            dependencies: [],
-            swiftSettings: [
-                .swiftLanguageMode(.v6),
-                .enableExperimentalFeature("StrictConcurrency"),
-            ]
+            dependencies: []
         ),
         .testTarget(
             name: "CounterKitTests",
             dependencies: [
                 "CounterKit",
                 .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench"),
-            ],
-            swiftSettings: [
-                .swiftLanguageMode(.v6),
             ]
         ),
     ],
