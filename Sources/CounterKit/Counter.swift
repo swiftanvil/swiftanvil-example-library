@@ -14,11 +14,13 @@ public actor Counter {
     ///
     /// - Parameter initialValue: The starting value. Defaults to `0`.
     public init(initialValue: Int = 0) {
-        self._value = initialValue
+        _value = initialValue
     }
 
     /// The current counter value.
-    public var value: Int { _value }
+    public var value: Int {
+        _value
+    }
 
     /// Increments the counter by one.
     public func increment() {

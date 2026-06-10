@@ -10,13 +10,13 @@ let package = Package(
         .macOS(.v15),
         .tvOS(.v18),
         .watchOS(.v11),
-        .visionOS(.v2),
+        .visionOS(.v2)
     ],
     products: [
-        .library(name: "CounterKit", targets: ["CounterKit"]),
+        .library(name: "CounterKit", targets: ["CounterKit"])
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-bench.git", from: "1.0.0"),
+        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-bench.git", from: "1.0.0")
     ],
     targets: [
         .target(
@@ -27,9 +27,9 @@ let package = Package(
             name: "CounterKitTests",
             dependencies: [
                 "CounterKit",
-                .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench"),
+                .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench")
             ]
-        ),
+        )
     ],
     swiftLanguageModes: [.v6]
 )
